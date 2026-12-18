@@ -1,5 +1,5 @@
 export function max(a, b) {
-  if (a > a) {
+  if (a > b) {
     return a;
   }
   return b;
